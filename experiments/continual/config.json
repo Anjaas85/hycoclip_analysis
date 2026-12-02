@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "backbones": [
+    "clip",
+    "hycoclip"
+  ],
+  "conditions": [
+    "related",
+    "unrelated"
+  ],
+  "schedules": {
+    "history": [
+      "A1",
+      "B",
+      "A2"
+    ],
+    "no_history": [
+      "B",
+      "A2"
+    ],
+    "exposure_matched": [
+      "B",
+      "B",
+      "A2"
+    ]
+  },
+  "width": 64,
+  "batch_size": 128,
+  "weight_decay": 0.0001,
+  "epochs": 30,
+  "tuning_epochs": 5,
+  "learning_rates": [
+    0.0001,
+    0.001
+  ],
+  "euclidean_temperature_multipliers": [
+    0.5,
+    2.0,
+    1.0,
+    4.0
+  ],
+  "hyperbolic_temperature_multipliers": [
+    0.5,
+    2.0
+  ],
+  "curvatures": [
+    0.1,
+    1.0
+  ],
+  "near_flat_c": 0.0001,
+  "prompt": "a photo of a {class_name}.",
+  "temperature_initializer": "median of strictly positive image-to-all-anchor squared distances on the first 1024 sorted seed-0 A1 training IDs, averaged across the two candidate unions; minimum 1e-8",
+  "scale": "1 / sqrt(mean(sum(raw_image_feature ** 2, dim=-1))) over official train IDs excluding the union of validation IDs from all seeds",
+  "sampling": "independent numpy PCG64 SeedSequence([seed, phase code, epoch]); every B phase uses the same paired orders; A2 orders identical across schedules",
+  "geometry": "repo exp_map0 spatial coordinates; stable Lorentz squared distance via delta=0.5*c*(||X-Y||^2-(tX-tY)^2), tX-tY=(||X||^2-||Y||^2)/(tX+tY); acosh(1+delta)^2=4*asinh(sqrt(delta/2))^2, Taylor at delta<1e-4; dimensionless radii above 4 use the exact exponentially rescaled Lorentz cosh law in float32 (documented radial_distance2), avoiding repo exp cap and ambient cancellation; metric unchanged"
+}

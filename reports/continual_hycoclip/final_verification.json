@@ -1,0 +1,41 @@
+{
+  "A2_example_budgets_first_epoch": [
+    0,
+    128,
+    640,
+    1280,
+    2560,
+    3840,
+    4500
+  ],
+  "A2_observation_steps_first_epoch": [
+    0,
+    1,
+    5,
+    10,
+    20,
+    30,
+    36
+  ],
+  "all_40_class_metrics_present": true,
+  "all_analysis_output_hashes_valid": true,
+  "all_checkpoint_and_event_hashes_valid": true,
+  "complete_final_streams": 108,
+  "max_recorded_absolute_gradient": 0.3836524486541748,
+  "max_recorded_dimensionless_probe_radius": {
+    "clip/hyperbolic": 52.70690155029297,
+    "clip/nearflat": 0.7094345688819885,
+    "hycoclip/hyperbolic": 38.772193908691406,
+    "hycoclip/nearflat": 0.434613436460495
+  },
+  "max_relative_float64_manifold_residual": 7.357012859037997e-16,
+  "optimizer_steps": 311040,
+  "paired_initializations_match": true,
+  "raw_events": 9576,
+  "streams_per_backbone_geometry_condition": 9,
+  "training_code_config_sha256": "820e7dadea0d97a89b4ab8d6c3e8e2d79e5218d0ad4952de855a60a2dc031a7f",
+  "two_observation_recovery_and_censoring_valid": true,
+  "used_environment_lock_sha256": "b5dad7dd00423f85db6a33f12448bfaef198a71ccc91559856027c915e41eba1",
+  "validation_only_selection_audited": true,
+  "verification_source_sha256": "95f567ca04ec4a98a3751781adb997301a8cf48a2d2984d0eb929fd9492e3505"
+}

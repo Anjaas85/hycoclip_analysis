@@ -52,3 +52,12 @@ visualizations/
 # Snellius job outputs
 *.out
 *.job
+# Frozen-feature continual-learning pilot artifacts
+.venv-continual/
+artifacts/continual/
+# Environment may be a symlink to executable local storage.
+.venv-continual
+# Large, reproducible raw analysis exports remain local.
+reports/continual_hycoclip/events.csv
+reports/continual_hycoclip/per_class.csv
+reports/continual_hycoclip/curvature_diagnostics.csv
